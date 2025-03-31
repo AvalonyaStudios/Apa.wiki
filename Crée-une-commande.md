@@ -36,5 +36,5 @@ class DemoCommand extends BaseCommand<Player> {
 new DemoCommand().register(/** Plugin instance */);
 ```
 
-### Méthodes de l'API
+## Méthodes de l'API
 - `BaseCommand.addArgument()` Pour ajouter un argument
